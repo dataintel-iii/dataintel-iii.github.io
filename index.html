@@ -1,42 +1,1196 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Data Intel III</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f4f6f9;
-            color: #222;
-            text-align: center;
-            padding: 80px 20px;
-        }
-        .container {
-            max-width: 650px;
-            margin: auto;
-            background: white;
-            padding: 40px;
-            border-radius: 15px;
-        }
-        h1 { color: #2563eb; }
-        a { color: #2563eb; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Intel - III | Data Research, Analytics &amp; Education</title>
+  <meta name="description" content="Data Intel - III delivers data research, statistical analysis, research consultancy, data science education, and evidence-based insights for institutions and businesses." />
+  <meta name="keywords" content="data research consultancy, data analytics services, statistical analysis, research methodology, data science education, research and data analysis, professional data training, data-driven insights, Data Intel - III" />
+  <meta name="author" content="Data Intel - III" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B1B33" />
+
+  <!-- Canonical URL placeholder: replace with your published GitHub Pages URL -->
+  <!-- <link rel="canonical" href="https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/" /> -->
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Data Intel - III" />
+  <meta property="og:title" content="Data Intel - III | Data Research, Analytics &amp; Education" />
+  <meta property="og:description" content="Turning data into knowledge and transforming knowledge into impact through rigorous research, analytics consultancy, and practical data science education." />
+  <meta property="og:locale" content="en_GB" />
+
+  <!-- Twitter / X Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Data Intel - III | Data Research, Analytics &amp; Education" />
+  <meta name="twitter:description" content="Independent data research, statistical analysis, consultancy, and professional training resources for researchers, organisations, and learners." />
+
+  <!-- Inline SVG Brand Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='6' fill='%230B1B33'/%3E%3Crect x='8' y='19' width='4.5' height='10' rx='1' fill='%2338BDF8'/%3E%3Crect x='15.75' y='13' width='4.5' height='16' rx='1' fill='%23FFFFFF'/%3E%3Crect x='23.5' y='8' width='4.5' height='21' rx='1' fill='%230284C7'/%3E%3Ccircle cx='25.75' cy='6' r='1.75' fill='%23FFDD00'/%3E%3C/svg%3E" />
+
+  <!-- Fonts (with clean system fallbacks for offline viewing) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Data Intel - III",
+        "description": "Data-driven research, statistical analysis, research consultancy, data science education, professional training, and knowledge sharing.",
+        "sameAs": ["https://buymeacoffee.com/datainteliy"],
+        "knowsAbout": [
+          "Data Research",
+          "Statistical Analysis",
+          "Research Methodology",
+          "Data Analytics",
+          "Data Science Education",
+          "Research Consultancy"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Data Intel - III",
+        "description": "Turning Data into Knowledge. Transforming Knowledge into Impact."
+      },
+      {
+        "@type": "ProfessionalService",
+        "name": "Data Intel - III",
+        "serviceType": [
+          "Data Research and Analysis",
+          "Research Consultancy",
+          "Data Science and Technology",
+          "Education and Professional Training",
+          "Knowledge Sharing and Publications"
+        ],
+        "description": "Evidence-based data research, quantitative and mixed-methods analytical support, methodology consultancy, and practical training resources."
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --navy-950: #071222;
+      --navy-900: #0b1b33;
+      --navy-800: #132847;
+      --cobalt-700: #0f4c81;
+      --cobalt-600: #0284c7;
+      --cyan-400: #38bdf8;
+      --coffee: #ffdd00;
+      --coffee-hover: #f5d000;
+      --white: #ffffff;
+      --surface: #f4f7fa;
+      --surface-soft: #f8fafc;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ink: #0f172a;
+      --ink-body: #334155;
+      --ink-muted: #64748b;
+      --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+      --radius: 6px;
+      --container: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; font-family: var(--font-sans); color: var(--ink); background: var(--white); }
+    body { margin: 0; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    h1, h2, h3, h4 { font-family: var(--font-display); margin: 0; text-wrap: balance; color: var(--navy-900); }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--cobalt-600); outline-offset: 2px; border-radius: 3px; }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .skip-link:focus {
+      position: fixed; top: 12px; left: 12px; z-index: 100; width: auto; height: auto;
+      padding: 10px 16px; margin: 0; clip: auto; background: var(--navy-900); color: #fff;
+      border-radius: var(--radius); font-size: 14px; font-weight: 600;
+    }
+
+    .container { max-width: var(--container); margin: 0 auto; padding: 0 24px; }
+    .section { padding: 88px 0; border-bottom: 1px solid var(--border); }
+    .section-surface { background: var(--surface); }
+    .kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.04em; color: var(--cobalt-700); margin-bottom: 12px; }
+    .section-title { font-size: clamp(1.75rem, 3vw, 2.35rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; }
+    .section-lead { font-size: 15px; color: var(--ink-muted); line-height: 1.65; max-width: 64ch; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+    /* Header */
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255,255,255,0.96); backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 32px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; flex-shrink: 0; }
+    .brand-name { font-family: var(--font-display); font-weight: 700; font-size: 17px; letter-spacing: -0.02em; color: var(--navy-900); }
+    .brand-light .brand-name { color: #fff; }
+    .desktop-nav { display: none; align-items: center; gap: 28px; font-size: 14px; font-weight: 500; color: var(--ink-muted); }
+    .desktop-nav a { position: relative; padding: 4px 0; white-space: nowrap; transition: color .15s; }
+    .desktop-nav a:hover { color: var(--navy-900); }
+    .desktop-nav a::after {
+      content: ""; position: absolute; left: 0; bottom: 0; height: 1.5px; width: 0;
+      background: var(--cobalt-700); transition: width .2s;
+    }
+    .desktop-nav a:hover::after { width: 100%; }
+    .header-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+    .desktop-coffee { display: none; }
+    .mobile-toggle {
+      display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px;
+      background: transparent; border: 1px solid transparent; border-radius: var(--radius); color: var(--navy-900);
+    }
+    .mobile-toggle:hover { background: var(--surface); }
+    .mobile-nav {
+      display: none; border-top: 1px solid var(--border); background: var(--white); padding: 16px 24px 20px;
+    }
+    .mobile-nav.open { display: block; }
+    .mobile-nav a.nav-item {
+      display: block; padding: 10px 0; font-size: 14px; font-weight: 500; color: var(--ink-body);
+      border-bottom: 1px solid #f1f5f9;
+    }
+    .mobile-nav .mobile-coffee-wrap { margin-top: 14px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      font-size: 14px; font-weight: 600; padding: 11px 20px; border-radius: var(--radius);
+      border: 1px solid transparent; white-space: nowrap; transition: background .15s, border-color .15s, color .15s;
+    }
+    .btn-sm { font-size: 12px; padding: 8px 14px; gap: 6px; }
+    .btn-lg { font-size: 14px; padding: 13px 24px; gap: 10px; }
+    .btn-primary { background: var(--navy-900); color: #fff; }
+    .btn-primary:hover { background: var(--navy-800); }
+    .btn-light { background: #fff; color: var(--navy-900); }
+    .btn-light:hover { background: #f1f5f9; }
+    .btn-outline-light { background: transparent; color: #fff; border-color: rgba(255,255,255,0.28); }
+    .btn-outline-light:hover { background: rgba(255,255,255,0.1); }
+    .btn-secondary { background: var(--surface); color: var(--ink-body); border-color: var(--border); }
+    .btn-secondary:hover { background: #e2e8f0; }
+    .btn-coffee { background: var(--coffee); color: var(--navy-900); border-color: #e5c600; }
+    .btn-coffee:hover { background: var(--coffee-hover); }
+    .link-action {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600;
+      color: var(--cobalt-700); background: none; border: none; padding: 0; white-space: nowrap;
+    }
+    .link-action:hover { color: var(--navy-900); }
+
+    /* Hero */
+    .hero {
+      position: relative; background: var(--navy-900); color: #fff; overflow: hidden;
+      background-image:
+        linear-gradient(to right, rgba(148,163,184,0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148,163,184,0.07) 1px, transparent 1px);
+      background-size: 48px 48px;
+      padding: 72px 0 60px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: stretch; }
+    .hero h1 {
+      color: #fff; font-size: clamp(2.15rem, 4.1vw, 3.5rem); font-weight: 700;
+      line-height: 1.1; letter-spacing: -0.025em; margin-top: 16px;
+    }
+    .hero-kicker { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--cyan-400); }
+    .hero-copy { margin-top: 20px; font-size: 16px; color: #cbd5e1; line-height: 1.65; max-width: 58ch; }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+    .hero-panel {
+      border: 1px solid rgba(255,255,255,0.16); border-radius: var(--radius);
+      background: var(--navy-950); padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .hero-strip {
+      margin-top: 52px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.14);
+      display: grid; grid-template-columns: 1fr; gap: 24px;
+    }
+    .hero-strip h2 { font-size: 14px; font-weight: 600; color: #fff; margin-bottom: 6px; }
+    .hero-strip p { font-size: 13px; color: #cbd5e1; line-height: 1.55; }
+
+    /* Grids */
+    .split-grid { display: grid; grid-template-columns: 1fr; gap: 40px; }
+    .two-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .three-col { display: grid; grid-template-columns: 1fr; gap: 24px; }
+    .bento-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+
+    /* Cards */
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 28px;
+      display: flex; flex-direction: column; justify-content: space-between; transition: border-color .15s;
+    }
+    .card:hover { border-color: rgba(15,76,129,0.45); }
+    .meta-row { font-size: 12px; color: var(--ink-muted); }
+    .meta-accent { font-weight: 600; color: var(--cobalt-700); }
+    .card h3 { font-size: 19px; font-weight: 700; letter-spacing: -0.015em; margin-top: 10px; line-height: 1.25; }
+    .card p.desc { font-size: 14px; color: var(--ink-body); line-height: 1.65; margin-top: 10px; }
+    .deliverables { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; font-size: 13.5px; color: var(--ink-body); }
+    .deliverables li { position: relative; padding-left: 14px; line-height: 1.45; }
+    .deliverables li::before {
+      content: ""; position: absolute; left: 0; top: 8px; width: 4px; height: 4px;
+      border-radius: 50%; background: var(--cobalt-700);
+    }
+    .card-foot { margin-top: 22px; padding-top: 16px; border-top: 1px solid #f1f5f9; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+    /* Research toolbar */
+    .toolbar {
+      display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px;
+      border-bottom: 1px solid var(--border); margin-top: 32px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; background: #eef2f6; border-radius: var(--radius); width: fit-content; }
+    .tab-btn {
+      border: none; background: transparent; color: var(--ink-muted); font-size: 12px; font-weight: 500;
+      padding: 7px 12px; border-radius: 4px; white-space: nowrap; transition: background .15s, color .15s;
+    }
+    .tab-btn:hover { color: var(--navy-900); }
+    .tab-btn.active { background: #fff; color: var(--navy-900); box-shadow: 0 1px 2px rgba(15,23,42,0.08); font-weight: 600; }
+    .search-input {
+      width: 100%; max-width: 300px; padding: 9px 12px; font-size: 14px; border: 1px solid var(--border-strong);
+      border-radius: var(--radius); background: #fff; color: var(--ink);
+    }
+    .article-item { padding: 0 0 24px; border-bottom: 1px solid var(--border); display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+    .article-title-btn {
+      background: none; border: none; padding: 0; text-align: left; font-family: var(--font-display);
+      font-size: 18px; font-weight: 700; color: var(--navy-900); line-height: 1.3; margin-top: 10px;
+    }
+    .article-title-btn:hover { color: var(--cobalt-700); }
+
+    /* Support Band */
+    .support-band { background: var(--navy-900); color: #fff; padding: 76px 0; }
+    .support-band h2 { color: #fff; font-size: clamp(1.75rem, 3vw, 2.3rem); margin-top: 10px; }
+    .support-band p.copy { color: #cbd5e1; font-size: 15px; line-height: 1.7; max-width: 60ch; margin-top: 14px; }
+    .support-note { font-size: 12px; color: #94a3b8; margin-top: 12px; }
+
+    /* Form */
+    .form-box { border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; background: #fff; }
+    .form-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    label { display: block; font-size: 12px; font-weight: 600; color: var(--navy-900); margin-bottom: 6px; }
+    input[type="text"], input[type="email"], select, textarea {
+      width: 100%; padding: 10px 12px; font-size: 14px; color: var(--ink);
+      border: 1px solid var(--border-strong); border-radius: var(--radius); background: #fff;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--cobalt-700); outline: none; }
+    .field-error { margin-top: 5px; font-size: 12px; color: #b91c1c; }
+    .info-dl { margin: 24px 0 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .info-dl div { padding: 14px 0; border-bottom: 1px solid #f1f5f9; }
+    .info-dl div:last-child { border-bottom: none; }
+    .info-dl dt { font-size: 13px; font-weight: 600; color: var(--navy-900); }
+    .info-dl dd { margin: 4px 0 0; font-size: 13px; color: var(--ink-muted); }
+
+    /* Diagram Container */
+    .chart-wrap { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-soft); padding: 16px; }
+    .chart-wrap-dark { background: rgba(7,18,34,0.85); border-color: rgba(255,255,255,0.12); }
+    .chart-wrap svg { width: 100%; height: auto; display: block; }
+
+    /* Footer */
+    .site-footer { background: var(--navy-950); color: #94a3b8; padding: 56px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1fr; gap: 36px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+    .footer-grid h3 { font-size: 12px; font-weight: 600; color: #fff; margin-bottom: 12px; letter-spacing: 0.04em; }
+    .footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 13.5px; }
+    .footer-grid a:hover { color: #fff; }
+    .footer-bottom { padding-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 12px; color: #64748b; }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 60; background: rgba(7,18,34,0.75);
+      display: none; align-items: center; justify-content: center; padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-panel {
+      width: 100%; max-width: 760px; max-height: 90vh; overflow-y: auto;
+      background: #fff; border-radius: 8px; border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(7,18,34,0.35);
+    }
+    .modal-head {
+      position: sticky; top: 0; background: #fff; border-bottom: 1px solid var(--border);
+      padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .modal-body { padding: 28px 24px; display: grid; gap: 20px; }
+    .modal-close {
+      background: transparent; border: 1px solid transparent; padding: 6px 10px;
+      border-radius: 4px; color: var(--ink-muted); font-size: 18px; line-height: 1;
+    }
+    .modal-close:hover { background: var(--surface); color: var(--navy-900); }
+
+    @media (min-width: 640px) {
+      .desktop-coffee { display: block; }
+      .hero-strip { grid-template-columns: repeat(2, 1fr); }
+      .two-col { grid-template-columns: repeat(2, 1fr); }
+      .form-grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .deliverables-2 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 860px) {
+      .desktop-nav { display: flex; }
+      .mobile-toggle { display: none; }
+      .hero-grid { grid-template-columns: 7fr 5fr; }
+      .hero-strip { grid-template-columns: repeat(4, 1fr); }
+      .split-grid { grid-template-columns: 5fr 7fr; gap: 60px; }
+      .three-col { grid-template-columns: repeat(3, 1fr); }
+      .bento-grid { grid-template-columns: repeat(3, 1fr); }
+      .bento-wide { grid-column: span 2; }
+      .toolbar { flex-direction: row; align-items: center; justify-content: space-between; }
+      .footer-grid { grid-template-columns: 5fr 3fr 4fr; }
+      .support-grid { display: grid; grid-template-columns: 7fr 5fr; gap: 40px; align-items: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>Hello, I'm Your Data Intel III !</h1>
-        <h2>Welcome to My Website</h2>
-        <p>
-            I'm passionate about technology,
-            programming and learning new things.
-        </p>
-        <h3>My Projects</h3>
-        <p>Welcome to my personal portfolio.</p>
-        <a href="https://github.com/dataintel-iii">
-            Visit My GitHub
+  <a class="sr-only skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Data Intel - III home">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="6" fill="#F4F7FA" stroke="rgba(11,27,51,0.16)" stroke-width="1.25"/>
+          <rect x="8.5" y="19" width="4.25" height="9.5" rx="0.9" fill="#0284C7"/>
+          <rect x="15.875" y="13.5" width="4.25" height="15" rx="0.9" fill="#0B1B33"/>
+          <rect x="23.25" y="8.5" width="4.25" height="20" rx="0.9" fill="#0F4C81"/>
+          <path d="M10.6 15.8L18 10.6L25.4 6.2" stroke="rgba(11,27,51,0.35)" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="25.4" cy="6.2" r="1.8" fill="#FFDD00"/>
+        </svg>
+        <span class="brand-name">Data Intel - III</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-coffee desktop-coffee" href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" aria-label="Buy Us a Coffee on Buy Me a Coffee (opens in a new tab)">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+          <span>Buy Us a Coffee</span>
         </a>
+        <button id="mobile-toggle" class="mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
     </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+      <a class="nav-item" href="#about">About</a>
+      <a class="nav-item" href="#services">Services</a>
+      <a class="nav-item" href="#research">Research &amp; Insights</a>
+      <a class="nav-item" href="#learning">Education &amp; Learning</a>
+      <a class="nav-item" href="#projects">Projects</a>
+      <a class="nav-item" href="#collaborate">Collaborate</a>
+      <a class="nav-item" href="#support">Support Our Work</a>
+      <a class="nav-item" href="#contact">Contact</a>
+      <div class="mobile-coffee-wrap">
+        <a class="btn btn-coffee" style="width:100%" href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" aria-label="Buy Us a Coffee on Buy Me a Coffee (opens in a new tab)">Buy Us a Coffee</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div style="display:flex;flex-direction:column;justify-content:center;">
+            <p class="hero-kicker">Data Research · Analytics · Education</p>
+            <h1>Turning Data into Knowledge. Transforming Knowledge into Impact.</h1>
+            <p class="hero-copy">Data Intel - III brings together research, analytics, education and innovation to help individuals and organisations make informed, evidence-based decisions.</p>
+            <div class="hero-ctas">
+              <a class="btn btn-light" href="#services">Explore Our Services &rarr;</a>
+              <button class="btn btn-outline-light" type="button" onclick="jumpToEnquiry('Research Consultancy','Research project discussion')">Discuss a Research Project</button>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="chart-wrap chart-wrap-dark">
+              <svg viewBox="0 0 360 175" role="img" aria-label="Conceptual analytical diagram representing Data Intel - III research structure">
+                <line x1="28" y1="36" x2="332" y2="36" stroke="rgba(148,163,184,0.2)" stroke-width="0.75"/>
+                <line x1="28" y1="74" x2="332" y2="74" stroke="rgba(148,163,184,0.2)" stroke-width="0.75"/>
+                <line x1="28" y1="112" x2="332" y2="112" stroke="rgba(148,163,184,0.2)" stroke-width="0.75"/>
+                <line x1="28" y1="146" x2="332" y2="146" stroke="rgba(148,163,184,0.35)" stroke-width="1"/>
+                <path d="M 28 128 L 88 112 L 148 98 L 208 82 L 268 62 L 328 40 L 328 84 L 268 96 L 208 106 L 148 116 L 88 124 L 28 134 Z" fill="rgba(56,189,248,0.14)"/>
+                <polyline points="28,131 88,118 148,107 208,94 268,78 328,60" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linejoin="round"/>
+                <polyline points="28,133 88,128 148,121 208,114 268,106 328,98" fill="none" stroke="rgba(148,163,184,0.55)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                <rect x="64" y="102" width="12" height="44" rx="1.5" fill="rgba(56,189,248,0.25)"/>
+                <rect x="142" y="88" width="12" height="58" rx="1.5" fill="rgba(255,255,255,0.2)"/>
+                <rect x="220" y="70" width="12" height="76" rx="1.5" fill="rgba(2,132,199,0.4)"/>
+                <circle cx="328" cy="60" r="4" fill="#FFDD00"/>
+                <text x="28" y="164" fill="#94A3B8" font-size="10" font-family="IBM Plex Mono, monospace">Data</text>
+                <text x="180" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="IBM Plex Mono, monospace">Evidence Synthesis (Conceptual)</text>
+                <text x="332" y="164" text-anchor="end" fill="#94A3B8" font-size="10" font-family="IBM Plex Mono, monospace">Impact</text>
+              </svg>
+            </div>
+            <div style="margin-top:20px;display:flex;justify-content:space-between;font-size:12px;color:#cbd5e1;">
+              <span>Data Intel - III</span>
+              <span>Evidence-Based Practice</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-strip">
+          <div>
+            <h2>Research &amp; Analysis</h2>
+            <p>Quantitative, qualitative, and statistical enquiry built on documented assumptions.</p>
+          </div>
+          <div>
+            <h2>Advisory &amp; Consultancy</h2>
+            <p>Methodology framing, study design, and decision-support reporting.</p>
+          </div>
+          <div>
+            <h2>Applied Data Science</h2>
+            <p>Reproducible analytical workflows, forecasting, and interpretable modelling.</p>
+          </div>
+          <div>
+            <h2>Education &amp; Knowledge</h2>
+            <p>Open methodological briefs, tutorials, and future training programmes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container split-grid">
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <p class="kicker" style="margin:0;">About Data Intel - III</p>
+          <h2 class="section-title">Rigorous data practice anchored in clarity and integrity.</h2>
+          <p class="section-lead">Data Intel - III operates at the intersection of empirical research, applied analytics, and accessible education. We serve academic researchers, educational institutions, students, businesses, and public-interest organisations seeking structured, transparent evidence rather than hype.</p>
+        </div>
+
+        <div style="display:grid;gap:32px;">
+          <div class="two-col" style="padding-bottom:28px;border-bottom:1px solid var(--border);">
+            <div>
+              <h3 style="font-size:14px;font-weight:600;margin-bottom:8px;">Our Mission</h3>
+              <p style="font-size:14px;color:var(--ink-body);line-height:1.65;">To empower individuals, researchers and organisations through meaningful data-driven research, accessible education, analytical excellence and evidence-based insights.</p>
+            </div>
+            <div>
+              <h3 style="font-size:14px;font-weight:600;margin-bottom:8px;">Our Vision</h3>
+              <p style="font-size:14px;color:var(--ink-body);line-height:1.65;">A research and decision-making culture where data is examined critically, uncertainty is communicated honestly, and analytical knowledge remains broadly accessible.</p>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div>
+              <p class="mono" style="font-size:12px;color:var(--cobalt-700);">01</p>
+              <h3 style="font-size:16px;margin:6px 0;">Methodological Rigour</h3>
+              <p style="font-size:13.5px;color:var(--ink-body);">Every analysis rests on transparent assumptions, documented cleaning decisions, and methods matched honestly to the underlying question.</p>
+            </div>
+            <div>
+              <p class="mono" style="font-size:12px;color:var(--cobalt-700);">02</p>
+              <h3 style="font-size:16px;margin:6px 0;">Intellectual Honesty</h3>
+              <p style="font-size:13.5px;color:var(--ink-body);">Limitations, uncertainty intervals, and alternative explanations are stated plainly rather than hidden behind overconfident headlines.</p>
+            </div>
+            <div>
+              <p class="mono" style="font-size:12px;color:var(--cobalt-700);">03</p>
+              <h3 style="font-size:16px;margin:6px 0;">Accessible Clarity</h3>
+              <p style="font-size:13.5px;color:var(--ink-body);">Complex statistical findings are translated into clear structure and readable prose so students, researchers, and leaders can act on them.</p>
+            </div>
+            <div>
+              <p class="mono" style="font-size:12px;color:var(--cobalt-700);">04</p>
+              <h3 style="font-size:16px;margin:6px 0;">Open Knowledge Sharing</h3>
+              <p style="font-size:13.5px;color:var(--ink-body);">Educational notes, methodological guides, and practical frameworks help broaden analytical literacy beyond closed specialist circles.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section section-surface">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:44px;">
+          <div>
+            <p class="kicker">Our Services</p>
+            <h2 class="section-title">Practical analytical and research capabilities.</h2>
+            <p class="section-lead" style="margin-top:10px;">Structured support across empirical analysis, methodology design, reproducible workflows, and professional learning.</p>
+          </div>
+          <button class="btn btn-primary" type="button" onclick="jumpToEnquiry('Research Consultancy','Service consultation request')">Request a Consultation</button>
+        </div>
+
+        <div class="bento-grid">
+          <article class="card bento-wide">
+            <div>
+              <div style="display:flex;justify-content:space-between;gap:12px;" class="meta-row">
+                <span class="mono" style="color:var(--cobalt-700);">01.</span>
+                <span>Academic researchers, institutions, and policy teams</span>
+              </div>
+              <h3>Data Research and Analysis</h3>
+              <p class="desc">Structured exploratory, statistical, and mixed-methods analysis designed to turn complex raw datasets into defensible, decision-ready evidence.</p>
+              <ul class="deliverables deliverables-2">
+                <li>Exploratory data analysis and data auditing</li>
+                <li>Statistical analysis and hypothesis testing</li>
+                <li>Quantitative research support</li>
+                <li>Qualitative and mixed-methods research support</li>
+                <li>Data interpretation and structured reporting</li>
+                <li>Research-grade data visualisation</li>
+              </ul>
+            </div>
+            <div class="card-foot">
+              <button class="link-action" type="button" onclick="jumpToEnquiry('Research & Analysis','Enquiry: Data Research and Analysis')">Request Analysis Support &rarr;</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div style="display:flex;justify-content:space-between;gap:12px;" class="meta-row">
+                <span class="mono" style="color:var(--cobalt-700);">02.</span>
+                <span>Universities, NGOs, and businesses</span>
+              </div>
+              <h3>Research Consultancy</h3>
+              <p class="desc">Methodological guidance across the full research lifecycle—from framing answerable questions and sampling design to transparent evidence synthesis.</p>
+              <ul class="deliverables">
+                <li>Research design and methodology</li>
+                <li>Academic research support</li>
+                <li>Evidence-based reporting</li>
+                <li>Research project consultation</li>
+                <li>Data-driven decision support</li>
+              </ul>
+            </div>
+            <div class="card-foot">
+              <button class="link-action" type="button" onclick="jumpToEnquiry('Research Consultancy','Enquiry: Research Consultancy')">Discuss a Research Project &rarr;</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <div style="display:flex;justify-content:space-between;gap:12px;" class="meta-row">
+                <span class="mono" style="color:var(--cobalt-700);">03.</span>
+                <span>Businesses and analytical teams</span>
+              </div>
+              <h3>Data Science and Technology</h3>
+              <p class="desc">Practical analytical workflows, reproducible scripting pipelines, and interpretable predictive models built around clarity rather than black-box hype.</p>
+              <ul class="deliverables">
+                <li>Applied data science solutions</li>
+                <li>Predictive analytics and forecasting</li>
+                <li>Machine learning education and applications</li>
+                <li>Data management and interpretation</li>
+                <li>Analytical workflow development</li>
+              </ul>
+            </div>
+            <div class="card-foot">
+              <button class="link-action" type="button" onclick="jumpToEnquiry('Data Science & Technology','Enquiry: Data Science and Technology')">Request a Consultation &rarr;</button>
+            </div>
+          </article>
+
+          <article class="card bento-wide">
+            <div>
+              <div style="display:flex;justify-content:space-between;gap:12px;" class="meta-row">
+                <span class="mono" style="color:var(--cobalt-700);">04.</span>
+                <span>Students, faculty, and aspiring professionals</span>
+              </div>
+              <h3>Education and Professional Training</h3>
+              <p class="desc">Applied instruction focused on building durable analytical judgement alongside core technical fluency across modern statistical and spreadsheet tools.</p>
+              <ul class="deliverables deliverables-2">
+                <li>Data analytics training</li>
+                <li>Statistics and research methodology</li>
+                <li>Python, R, SQL, and Excel workflows</li>
+                <li>Data visualisation fundamentals</li>
+                <li>Practical research skills</li>
+                <li>Online workshops and guided tutorials</li>
+              </ul>
+            </div>
+            <div class="card-foot">
+              <button class="link-action" type="button" onclick="jumpToEnquiry('Education & Training','Enquiry: Education and Professional Training')">Enquire About Training &rarr;</button>
+            </div>
+          </article>
+
+          <article class="card bento-wide" style="grid-column:1 / -1;">
+            <div class="two-col" style="align-items:center;">
+              <div>
+                <div class="meta-row"><span class="mono" style="color:var(--cobalt-700);">05.</span> &middot; Open readership, educators, and practitioners</div>
+                <h3>Knowledge Sharing and Publications</h3>
+                <p class="desc">Open methodological notes, plain-language tutorials, and analytical perspectives bridging academic rigour with real-world operational practice.</p>
+              </div>
+              <div>
+                <ul class="deliverables deliverables-2" style="margin-top:0;">
+                  <li>Research articles and briefs</li>
+                  <li>Educational resources</li>
+                  <li>Step-by-step data tutorials</li>
+                  <li>Analytical insights</li>
+                  <li>Industry and academic perspectives</li>
+                </ul>
+                <div style="margin-top:16px;">
+                  <a class="link-action" href="#research">Read Latest Insights &rarr;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research & Insights -->
+    <section id="research" class="section">
+      <div class="container">
+        <p class="kicker">Research &amp; Insights</p>
+        <h2 class="section-title">Methodological notes and analytical perspectives.</h2>
+        <p class="section-lead" style="margin-top:10px;">Open-access knowledge resources designed for researchers, analysts, educators, and students. Select any brief to read the full note or download a plain-text copy.</p>
+
+        <div class="toolbar">
+          <div class="tabs" id="article-tabs" role="tablist" aria-label="Filter research briefs">
+            <button class="tab-btn active" type="button" data-cat="All">All</button>
+            <button class="tab-btn" type="button" data-cat="Methodology">Methodology</button>
+            <button class="tab-btn" type="button" data-cat="Statistical Analysis">Statistical Analysis</button>
+            <button class="tab-btn" type="button" data-cat="Data Visualisation">Data Visualisation</button>
+            <button class="tab-btn" type="button" data-cat="Industry Trends">Industry Trends</button>
+          </div>
+          <input id="article-search" class="search-input" type="search" placeholder="Search briefs or topics" aria-label="Search research briefs" />
+        </div>
+
+        <div id="articles-grid" class="three-col" style="margin-top:36px;"></div>
+      </div>
+    </section>
+
+    <!-- Education & Learning -->
+    <section id="learning" class="section section-surface">
+      <div class="container">
+        <div class="split-grid" style="margin-bottom:44px;">
+          <div>
+            <p class="kicker">Education &amp; Learning</p>
+            <h2 class="section-title">Building lasting analytical literacy alongside technical fluency.</h2>
+            <p class="section-lead" style="margin-top:12px;">Open study guides are available directly in our Research &amp; Insights section. Structured short courses and online workshops are currently in planning and are not yet open for enrolment.</p>
+            <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;">
+              <button class="btn btn-primary" type="button" onclick="jumpToEnquiry('Education & Training','Expression of interest in upcoming training programmes')">Register Learning Interest</button>
+              <a class="link-action" href="#research">Explore Open Guides &rarr;</a>
+            </div>
+          </div>
+
+          <div class="chart-wrap" style="background:#fff;display:flex;align-items:center;justify-content:center;padding:24px;">
+            <svg viewBox="0 0 360 150" role="img" aria-label="Four-stage analytical learning pathway diagram">
+              <rect x="18" y="48" width="72" height="52" rx="4" fill="#F4F7FA" stroke="#CBD5E1"/>
+              <text x="54" y="78" text-anchor="middle" fill="#0B1B33" font-size="9.5" font-family="IBM Plex Mono, monospace">01 Audit</text>
+              <line x1="90" y1="74" x2="102" y2="74" stroke="#0F4C81" stroke-width="1.5"/>
+              <rect x="102" y="48" width="72" height="52" rx="4" fill="#F4F7FA" stroke="#CBD5E1"/>
+              <text x="138" y="78" text-anchor="middle" fill="#0B1B33" font-size="9.5" font-family="IBM Plex Mono, monospace">02 Query</text>
+              <line x1="174" y1="74" x2="186" y2="74" stroke="#0F4C81" stroke-width="1.5"/>
+              <rect x="186" y="48" width="72" height="52" rx="4" fill="#F4F7FA" stroke="#CBD5E1"/>
+              <text x="222" y="78" text-anchor="middle" fill="#0B1B33" font-size="9.5" font-family="IBM Plex Mono, monospace">03 Model</text>
+              <line x1="258" y1="74" x2="270" y2="74" stroke="#0F4C81" stroke-width="1.5"/>
+              <rect x="270" y="48" width="72" height="52" rx="4" fill="#FFFFFF" stroke="#0F4C81" stroke-width="1.6"/>
+              <text x="306" y="78" text-anchor="middle" fill="#0B1B33" font-size="9.5" font-family="IBM Plex Mono, monospace">04 Report</text>
+              <text x="180" y="130" text-anchor="middle" fill="#64748B" font-size="10" font-family="IBM Plex Mono, monospace">Reproducible Learning Progression</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <article class="card">
+            <div>
+              <p class="meta-row"><span class="meta-accent">Open Reading Resource</span> &middot; Written Guides &middot; Foundational</p>
+              <h3>Foundations of Research Design &amp; Evidence Framing</h3>
+              <p class="desc">Reading notes exploring how to translate broad questions into testable hypotheses, structured sampling plans, and clear evaluation criteria.</p>
+            </div>
+            <div class="card-foot"><a class="link-action" href="#research">Browse Related Briefs &rarr;</a></div>
+          </article>
+          <article class="card">
+            <div>
+              <p class="meta-row"><span class="meta-accent">Open Reading Resource</span> &middot; Study Notes &middot; Foundational to Intermediate</p>
+              <h3>Statistical Thinking &amp; Interpretation</h3>
+              <p class="desc">Plain-language guides covering distributions, sampling uncertainty, effect sizes, correlation limits, and reading published quantitative tables.</p>
+            </div>
+            <div class="card-foot"><a class="link-action" href="#research">Browse Related Briefs &rarr;</a></div>
+          </article>
+          <article class="card">
+            <div>
+              <p class="meta-row"><span style="font-weight:600;color:var(--ink-body);">Planned Curriculum · Not Yet Open</span> &middot; Online Workshop Series</p>
+              <h3>Applied Data Analytics with Excel, SQL &amp; Python</h3>
+              <p class="desc">Proposed hands-on training series covering structured cleaning, relational querying, exploratory scripting, and reproducible analysis workflows.</p>
+            </div>
+            <div class="card-foot"><button class="link-action" type="button" onclick="jumpToEnquiry('Education & Training','Training enquiry: Applied Data Analytics with Excel, SQL & Python')">Enquire When Launched &rarr;</button></div>
+          </article>
+          <article class="card">
+            <div>
+              <p class="meta-row"><span style="font-weight:600;color:var(--ink-body);">Planned Curriculum · Not Yet Open</span> &middot; Short Training Programme</p>
+              <h3>Statistical Computing in R &amp; Data Visualisation</h3>
+              <p class="desc">Planned practical cohort focusing on reproducible reporting, inferential modelling in R, and publication-grade chart composition.</p>
+            </div>
+            <div class="card-foot"><button class="link-action" type="button" onclick="jumpToEnquiry('Education & Training','Training enquiry: Statistical Computing in R & Data Visualisation')">Enquire When Launched &rarr;</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Portfolio -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px;">
+          <div>
+            <p class="kicker">Projects &amp; Portfolio</p>
+            <h2 class="section-title">Illustrative sample research frameworks.</h2>
+            <p class="section-lead" style="margin-top:10px;">Every item below is explicitly labelled as an illustrative sample blueprint demonstrating analytical structure and methodology—not completed client work.</p>
+          </div>
+          <div class="tabs" id="project-tabs" role="tablist" aria-label="Filter sample projects">
+            <button class="tab-btn active" type="button" data-pcat="All">All</button>
+            <button class="tab-btn" type="button" data-pcat="Policy & Spatial">Policy &amp; Spatial</button>
+            <button class="tab-btn" type="button" data-pcat="Research Analysis">Research Analysis</button>
+            <button class="tab-btn" type="button" data-pcat="Applied Modelling">Applied Modelling</button>
+            <button class="tab-btn" type="button" data-pcat="Education Framework">Education Framework</button>
+          </div>
+        </div>
+        <div id="projects-grid" class="two-col"></div>
+      </div>
+    </section>
+
+    <!-- Collaboration -->
+    <section id="collaborate" class="section section-surface">
+      <div class="container split-grid">
+        <div style="display:flex;flex-direction:column;gap:18px;">
+          <p class="kicker" style="margin:0;">Collaboration &amp; Partnerships</p>
+          <h2 class="section-title">Let's Collaborate to Create Meaningful Impact Through Data.</h2>
+          <p class="section-lead">We welcome thoughtful conversations with academic teams, educational organisations, businesses, NGOs, and independent researchers pursuing transparent, evidence-led work.</p>
+          <div>
+            <button class="btn btn-primary" type="button" onclick="jumpToEnquiry('Collaboration & Partnership','Collaboration proposal')">Collaborate With Us &rarr;</button>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div style="padding-top:18px;border-top:1px solid var(--border-strong);">
+            <h3 style="font-size:16px;margin-bottom:8px;">Academic &amp; Research Institutions</h3>
+            <p style="font-size:13.5px;color:var(--ink-body);">Co-authored studies, quantitative and mixed-methods support, reproducibility reviews, and structured methodological consultation.</p>
+          </div>
+          <div style="padding-top:18px;border-top:1px solid var(--border-strong);">
+            <h3 style="font-size:16px;margin-bottom:8px;">Businesses &amp; Corporate Organisations</h3>
+            <p style="font-size:13.5px;color:var(--ink-body);">Practical analytics frameworks, diagnostic reporting, decision-support modelling, and tailored team literacy workshops.</p>
+          </div>
+          <div style="padding-top:18px;border-top:1px solid var(--border-strong);">
+            <h3 style="font-size:16px;margin-bottom:8px;">Government &amp; NGOs</h3>
+            <p style="font-size:13.5px;color:var(--ink-body);">Evidence synthesis, survey evaluation pipelines, monitoring indicator frameworks, and transparent public-interest briefs.</p>
+          </div>
+          <div style="padding-top:18px;border-top:1px solid var(--border-strong);">
+            <h3 style="font-size:16px;margin-bottom:8px;">Universities &amp; Educational Initiatives</h3>
+            <p style="font-size:13.5px;color:var(--ink-body);">Guest methodological sessions, curriculum framing, practical data tutorials, and collaborative learning resources.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Support Our Work Section -->
+    <section id="support" class="support-band">
+      <div class="container support-grid">
+        <div>
+          <p class="hero-kicker" style="color:var(--coffee);">Support Our Work</p>
+          <h2>Support Our Research and Education.</h2>
+          <p class="copy">Data Intel - III publishes open methodological guides, analytical notes, and foundational tutorials to make rigorous data practice easier to access. Voluntary contributions through Buy Me a Coffee directly support independent research time, educational resources, and the continued development of this platform.</p>
+          <p class="support-note">No payment details are collected on this website. All contributions are processed securely on the official Buy Me a Coffee platform.</p>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;">
+          <a class="btn btn-lg btn-coffee" href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" aria-label="Buy Us a Coffee on Buy Me a Coffee (opens in a new tab)">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+            <span>Buy Us a Coffee</span>
+          </a>
+          <a href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" style="font-size:12px;color:#cbd5e1;text-decoration:underline;text-underline-offset:4px;">Contribute to Knowledge Sharing — datainteliy &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div style="max-width:720px;">
+          <p class="kicker">Contact Us</p>
+          <h2 class="section-title">Start a research, consultancy, or learning enquiry.</h2>
+          <p class="section-lead" style="margin-top:12px;">Share a brief outline of your project, analytical question, training need, or partnership idea.</p>
+          <dl class="info-dl">
+            <div>
+              <dt>Official Email</dt>
+              <dd>[Placeholder: add official company email before launch]</dd>
+            </div>
+            <div>
+              <dt>Business Address</dt>
+              <dd>[Placeholder: add registered office or operating region]</dd>
+            </div>
+            <div>
+              <dt>Social Channels</dt>
+              <dd>[Placeholder: LinkedIn, GitHub, X/ResearchGate profiles]</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div style="display:flex;flex-direction:column;gap:16px;">
+          <span class="brand brand-light">
+            <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="34" height="34" rx="6" fill="#071222" stroke="rgba(255,255,255,0.22)" stroke-width="1.25"/>
+              <rect x="8.5" y="19" width="4.25" height="9.5" rx="0.9" fill="#38BDF8"/>
+              <rect x="15.875" y="13.5" width="4.25" height="15" rx="0.9" fill="#FFFFFF"/>
+              <rect x="23.25" y="8.5" width="4.25" height="20" rx="0.9" fill="#60A5FA"/>
+              <path d="M10.6 15.8L18 10.6L25.4 6.2" stroke="rgba(255,255,255,0.55)" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="25.4" cy="6.2" r="1.8" fill="#FFDD00"/>
+            </svg>
+            <span class="brand-name">Data Intel - III</span>
+          </span>
+          <p style="font-size:13.5px;max-width:340px;line-height:1.6;">Turning Data into Knowledge. Transforming Knowledge into Impact. Research, analytics, consultancy, and accessible data education.</p>
+          <div>
+            <a class="btn btn-sm btn-coffee" href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" aria-label="Buy Us a Coffee on Buy Me a Coffee (opens in a new tab)">Buy Us a Coffee</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#research">Research &amp; Insights</a></li>
+            <li><a href="#learning">Education &amp; Learning</a></li>
+            <li><a href="#projects">Sample Projects</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Connect</h3>
+          <ul>
+            <li><a href="#collaborate">Collaboration &amp; Partnerships</a></li>
+            <li><a href="#contact">Contact &amp; Enquiries</a></li>
+            <li><a href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer">Support Data Intel - III &nearr;</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Data Intel - III. All rights reserved.</span>
+        <span>Official support link: <a href="https://buymeacoffee.com/datainteliy" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;">buymeacoffee.com/datainteliy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Modal -->
+  <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel" onclick="event.stopPropagation()">
+      <div class="modal-head">
+        <span id="modal-kicker" class="meta-row"></span>
+        <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const ARTICLES = [
+        {
+          id: 'designing-reproducible-research',
+          title: 'Designing Reproducible Quantitative Research Workflows',
+          category: 'Methodology',
+          format: 'Methodological Guide',
+          readTime: '6 min read',
+          excerpt: 'A practical architecture for separating raw source files, cleaning scripts, analytical models, and reporting outputs so findings remain auditable.',
+          takeaways: [
+            'Keep raw data strictly read-only and log every transformation in versioned scripts.',
+            'Document missing-data assumptions explicitly before running inferential tests.',
+            'Separate analytical computation from narrative presentation tables.'
+          ],
+          body: [
+            'Analytical credibility depends on more than a clean final chart. Whether an enquiry supports an academic dissertation, a public-interest report, or a commercial forecast, another analyst should be able to trace every reported figure back to its original observation.',
+            'A disciplined workflow divides work into four isolated stages: immutable raw storage, deterministic cleaning scripts, explicit statistical modelling code, and compiled publication artefacts. Each transition enforces assertions on row counts, unit consistency, and range bounds.'
+          ]
+        },
+        {
+          id: 'choosing-appropriate-statistical-tests',
+          title: 'Moving Beyond P-Values: Effect Sizes and Uncertainty Intervals',
+          category: 'Statistical Analysis',
+          format: 'Research Note',
+          readTime: '7 min read',
+          excerpt: 'Why decision-makers and researchers should pair significance testing with practical magnitude, confidence intervals, and diagnostic assumption checks.',
+          takeaways: [
+            'Statistical significance answers a sample-size-sensitive question, not practical importance.',
+            'Reporting confidence intervals exposes the true precision of an estimate.',
+            'Visual residual diagnostics often catch specification errors before formal tests do.'
+          ],
+          body: [
+            'Over-reliance on binary significance thresholds routinely distorts how evidence is read. With sufficiently large datasets, negligible shifts can cross arbitrary thresholds; with small pilot cohorts, meaningful signals can be prematurely discarded.',
+            'Sound reporting pairs point estimates in real-world units with intervals expressing sampling uncertainty and transparent diagnostic checks.'
+          ]
+        },
+        {
+          id: 'visualising-uncertainty-and-change',
+          title: 'Clarity First: Structuring Executive Data Visualisations',
+          category: 'Data Visualisation',
+          format: 'Practice Tutorial',
+          readTime: '5 min read',
+          excerpt: 'Principles of typographic hierarchy, colour restraint, and direct labelling that prevent analytical charts from misrepresenting proportional change.',
+          takeaways: [
+            'Anchor bar charts at zero baselines and label axis breaks unambiguously.',
+            'Use colour to direct attention to the key comparison rather than decorating every series.',
+            'Replace cluttered legends with direct end-of-line annotations wherever space allows.'
+          ],
+          body: [
+            'A well-designed analytical figure reduces the cognitive effort required to inspect a pattern accurately. Decoration and saturated multi-colour palettes force readers to decode visual noise before noticing the underlying relationship.',
+            'Effective publication graphics establish a quiet neutral grid, tabular numerals, and one deliberate accent colour for the focal finding.'
+          ]
+        },
+        {
+          id: 'mixed-methods-synthesis',
+          title: 'Integrating Qualitative Context with Quantitative Indicators',
+          category: 'Methodology',
+          format: 'Briefing Paper',
+          readTime: '6 min read',
+          excerpt: 'How structured interviews, open-ended coding, and statistical datasets reinforce one another in institutional and social research projects.',
+          takeaways: [
+            'Quantitative indicators reveal where a shift occurred; qualitative context explains why.',
+            'Sequence design deliberately—exploratory interviews can refine survey instruments.',
+            'Maintain transparent coding rubrics so thematic summaries stay defensible.'
+          ],
+          body: [
+            'Administrative records excel at measuring frequency and trend across populations. Yet numbers alone rarely expose unmeasured barriers or local incentives.',
+            'Mixed-methods synthesis pairs structured statistical measurement with systematic qualitative enquiry, documenting both convergence and productive tension.'
+          ]
+        },
+        {
+          id: 'interpretable-predictive-analytics',
+          title: 'When Simple Statistical Models Outperform Complex Black Boxes',
+          category: 'Industry Trends',
+          format: 'Analytical Perspective',
+          readTime: '5 min read',
+          excerpt: 'Balancing predictive accuracy, auditability, maintenance cost, and stakeholder comprehension when choosing analytical methods.',
+          takeaways: [
+            'Establish a clean baseline model before introducing high-complexity algorithms.',
+            'Prioritise out-of-sample stability and domain validity over marginal benchmark gains.',
+            'Document model limitations, data drift signals, and human review points.'
+          ],
+          body: [
+            'In policy analysis, education, and commercial planning, transparent baselines such as regularised regression or simple time-series decomposition frequently deliver strong accuracy with far clearer diagnostic visibility.',
+            'Model selection should reflect the stakes of the decision, data quality, and accountability needs of the people acting on the output.'
+          ]
+        },
+        {
+          id: 'evaluating-survey-data-quality',
+          title: 'A Pre-Analysis Audit Checklist for Survey and Secondary Datasets',
+          category: 'Statistical Analysis',
+          format: 'Checklist',
+          readTime: '4 min read',
+          excerpt: 'Essential validation checks for sampling bias, duplicate entries, scale shifts, and coding anomalies prior to formal statistical modelling.',
+          takeaways: [
+            'Inspect collection dates, questionnaire revisions, and non-response patterns first.',
+            'Flag implausible outliers and unit mismatches without silently deleting valid extremes.',
+            'Version every cleaning rule inside an audit log reviewed alongside final findings.'
+          ],
+          body: [
+            'Secondary datasets and multi-wave surveys frequently conceal subtle definitional changes across years or regions. Treating imported columns at face value risks propagating silent measurement error.',
+            'Investing disciplined time at the data-auditing stage saves substantial effort downstream during peer review.'
+          ]
+        }
+      ];
+
+      const PROJECTS = [
+        {
+          id: 'sample-urban-mobility',
+          title: 'Urban Transit Accessibility & Corridor Equity Model',
+          category: 'Policy & Spatial',
+          desc: 'Illustrative analytical blueprint demonstrating how public schedule data and demographic layers can be combined to evaluate neighbourhood transit reach.',
+          approach: 'Spatial catchment aggregation paired with travel-time distribution curves across peak and off-peak windows.',
+          tools: 'Python · SQL · Spatial Aggregation'
+        },
+        {
+          id: 'sample-survey-synthesis',
+          title: 'Multi-Wave Institutional Survey Cleaning & Reporting Pipeline',
+          category: 'Research Analysis',
+          desc: 'Illustrative research workflow showing how multi-year questionnaire responses are harmonised, audited for missingness, and compiled into transparent tables.',
+          approach: 'Automated validation rules, codebook version tracking, and summary figures with uncertainty intervals.',
+          tools: 'R · Tidyverse · Mixed Methods'
+        },
+        {
+          id: 'sample-demand-forecasting',
+          title: 'Seasonal Demand Decomposition & Scenario Planning Sheet',
+          category: 'Applied Modelling',
+          desc: 'Illustrative commercial analytics framework comparing baseline trend forecasts against conservative and upper-bound planning scenarios.',
+          approach: 'Time-series decomposition, residual error benchmarking, and plain-language sensitivity tables.',
+          tools: 'Excel · Python · Forecasting'
+        },
+        {
+          id: 'sample-curriculum-lab',
+          title: 'Applied Statistics & Visual Literacy Teaching Portfolio',
+          category: 'Education Framework',
+          desc: 'Illustrative instructional kit pairing clean public datasets with structured exercises building statistical judgement alongside tool proficiency.',
+          approach: 'Scaffolded problem sets progressing from data auditing to honest chart critique and narrative conclusions.',
+          tools: 'R / Python · SQL · Curriculum Design'
+        }
+      ];
+
+      let activeArticleCat = 'All';
+      let articleQuery = '';
+      let activeProjectCat = 'All';
+
+      function esc(str) {
+        return String(str).replace(/[&<>"']/g, function (c) {
+          return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c];
+        });
+      }
+
+      function renderArticles() {
+        const grid = document.getElementById('articles-grid');
+        const q = articleQuery.trim().toLowerCase();
+        const items = ARTICLES.filter(a =>
+          (activeArticleCat === 'All' || a.category === activeArticleCat) &&
+          (!q || a.title.toLowerCase().includes(q) || a.excerpt.toLowerCase().includes(q) || a.category.toLowerCase().includes(q))
+        );
+        if (!items.length) {
+          grid.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:36px 0;color:var(--ink-muted);font-size:14px;">No briefs match your current filter.</div>';
+          return;
+        }
+        grid.innerHTML = items.map(a => `
+          <article class="article-item">
+            <div>
+              <p class="meta-row">${esc(a.category)} &middot; ${esc(a.format)} &middot; ${esc(a.readTime)}</p>
+              <button class="article-title-btn" type="button" data-open-article="${a.id}">${esc(a.title)}</button>
+              <p style="font-size:14px;color:var(--ink-body);margin-top:10px;line-height:1.6;">${esc(a.excerpt)}</p>
+            </div>
+            <div><button class="link-action" type="button" data-open-article="${a.id}">Read Brief &rarr;</button></div>
+          </article>
+        `).join('');
+      }
+
+      function renderProjects() {
+        const grid = document.getElementById('projects-grid');
+        const items = PROJECTS.filter(p => activeProjectCat === 'All' || p.category === activeProjectCat);
+        grid.innerHTML = items.map(p => `
+          <article class="card">
+            <div>
+              <p class="meta-row"><span class="meta-accent">Illustrative Sample Project</span> &middot; ${esc(p.category)}</p>
+              <h3>${esc(p.title)}</h3>
+              <p class="desc">${esc(p.desc)}</p>
+              <p style="font-size:12.5px;color:var(--ink-muted);margin-top:12px;">Approach: ${esc(p.approach)}</p>
+            </div>
+            <div class="card-foot">
+              <span class="meta-row">${esc(p.tools)}</span>
+              <button class="link-action" type="button" data-open-project="${p.id}">Inspect &rarr;</button>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      document.getElementById('article-tabs').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-cat]');
+        if (!btn) return;
+        activeArticleCat = btn.getAttribute('data-cat');
+        this.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderArticles();
+      });
+
+      document.getElementById('article-search').addEventListener('input', function (e) {
+        articleQuery = e.target.value;
+        renderArticles();
+      });
+
+      document.getElementById('project-tabs').addEventListener('click', function (e) {
+        const btn = e.target.closest('button[data-pcat]');
+        if (!btn) return;
+        activeProjectCat = btn.getAttribute('data-pcat');
+        this.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b === btn));
+        renderProjects();
+      });
+
+      // Mobile menu
+      const mToggle = document.getElementById('mobile-toggle');
+      const mNav = document.getElementById('mobile-nav');
+      mToggle.addEventListener('click', function () {
+        const open = mNav.classList.toggle('open');
+        mToggle.setAttribute('aria-expanded', String(open));
+      });
+      mNav.querySelectorAll('a').forEach(a => a.addEventListener('click', function () {
+        mNav.classList.remove('open');
+        mToggle.setAttribute('aria-expanded', 'false');
+      }));
+
+      // Modal logic
+      const backdrop = document.getElementById('modal-backdrop');
+      const modalKicker = document.getElementById('modal-kicker');
+      const modalBody = document.getElementById('modal-body');
+      function openModal(kicker, html) {
+        modalKicker.textContent = kicker;
+        modalBody.innerHTML = html;
+        backdrop.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeModal() {
+        backdrop.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+      document.getElementById('modal-close').addEventListener('click', closeModal);
+      backdrop.addEventListener('click', closeModal);
+      window.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+
+      document.addEventListener('click', function (e) {
+        const artBtn = e.target.closest('[data-open-article]');
+        if (artBtn) {
+          const a = ARTICLES.find(x => x.id === artBtn.getAttribute('data-open-article'));
+          if (!a) return;
+          openModal(`${a.category} · ${a.format} · ${a.readTime}`, `
+            <h2 id="modal-title" style="font-size:24px;line-height:1.25;">${esc(a.title)}</h2>
+            <p style="font-size:15px;color:var(--ink-body);line-height:1.7;">${esc(a.excerpt)}</p>
+            ${a.body.map(p => `<p style="font-size:15px;color:var(--ink-body);line-height:1.75;">${esc(p)}</p>`).join('')}
+            <div style="border-top:1px solid var(--border);padding-top:16px;">
+              <h3 style="font-size:14px;margin-bottom:10px;">Key Methodological Takeaways</h3>
+              <ul class="deliverables">${a.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end;border-top:1px solid var(--border);padding-top:16px;">
+              <button class="btn btn-sm btn-secondary" type="button" id="dl-brief-btn">Download Brief (.txt)</button>
+              <button class="btn btn-sm btn-primary" type="button" id="discuss-brief-btn">Discuss This Topic</button>
+            </div>
+          `);
+          document.getElementById('dl-brief-btn').onclick = function () {
+            const text = `${a.title}\nData Intel - III\n\n${a.excerpt}\n\n${a.body.join('\n\n')}\n\nKey Takeaways:\n${a.takeaways.map((t, i) => (i+1) + '. ' + t).join('\n')}\n\nSupport: https://buymeacoffee.com/datainteliy`;
+            const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url; link.download = a.id + '.txt'; link.click();
+            URL.revokeObjectURL(url);
+          };
+          document.getElementById('discuss-brief-btn').onclick = function () {
+            closeModal();
+            window.jumpToEnquiry('Research Consultancy', 'Enquiry regarding: ' + a.title);
+          };
+        }
+
+        const projBtn = e.target.closest('[data-open-project]');
+        if (projBtn) {
+          const p = PROJECTS.find(x => x.id === projBtn.getAttribute('data-open-project'));
+          if (!p) return;
+          openModal(`Illustrative Sample Project · ${p.category}`, `
+            <h2 id="modal-title" style="font-size:24px;line-height:1.25;">${esc(p.title)}</h2>
+            <p style="font-size:13px;color:var(--ink-muted);">Transparency notice: This is an illustrative sample framework demonstrating analytical structure—not a claim of completed client work.</p>
+            <dl class="info-dl" style="margin-top:0;">
+              <div><dt>Overview</dt><dd style="color:var(--ink-body);">${esc(p.desc)}</dd></div>
+              <div><dt>Analytical Approach</dt><dd style="color:var(--ink-body);">${esc(p.approach)}</dd></div>
+              <div><dt>Tools &amp; Methods</dt><dd>${esc(p.tools)}</dd></div>
+            </dl>
+            <div style="display:flex;justify-content:flex-end;gap:12px;">
+              <button class="btn btn-sm btn-primary" type="button" id="discuss-proj-btn">Discuss a Similar Project</button>
+            </div>
+          `);
+          document.getElementById('discuss-proj-btn').onclick = function () {
+            closeModal();
+            window.jumpToEnquiry('Research & Analysis', 'Project enquiry inspired by: ' + p.title);
+          };
+        }
+      });
+
+      // Scroll helper for enquiry buttons
+      window.jumpToEnquiry = function () {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+
+      renderArticles();
+      renderProjects();
+    })();
+  </script>
 </body>
 </html>
